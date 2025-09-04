@@ -1,0 +1,10 @@
+What is the capital of India?|Mumbai|New Delhi|Kolkata|Chennai|New Delhi
+Who is known as the Father of the Nation in India?|Bhagat Singh|Subhas Chandra Bose|Mahatma Gandhi|Jawaharlal Nehru|Mahatma Gandhi
+Which is the national animal of India?|Lion|Tiger|Elephant|Leopard|Tiger
+Which Indian city is called the Pink City?|Jaipur|Udaipur|Jodhpur|Agra|Jaipur
+Who was the first Prime Minister of India?|Sardar Patel|Jawaharlal Nehru|Indira Gandhi|Rajendra Prasad|Jawaharlal Nehru
+Which is the national sport of India?|Cricket|Hockey|Kabaddi|Football|Hockey
+Which river is considered the holiest in India?|Ganga|Yamuna|Godavari|Narmada|Ganga
+Where is the Taj Mahal located?|Jaipur|New Delhi|Agra|Varanasi|Agra
+Which is the largest state in India by area?|Rajasthan|Madhya Pradesh|Maharashtra|Uttar Pradesh|Rajasthan
+Who is known as the Missile Man of India?|Homi Bhabha|Vikram Sarabhai|A. P. J. Abdul Kalam|C. V. Raman|A. P. J. Abdul Kalam
