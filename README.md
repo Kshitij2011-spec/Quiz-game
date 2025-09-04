@@ -18,9 +18,10 @@ This project demonstrates Python basics like **file handling, loops, conditional
 ## 📂 File Structure
 quiz-game/
 │
-├── quiz_game.py # Main Python game file
-├── quiz_game_questions.txt # Question bank (India-based questions)
-└── README.md # Project documentation
+├── quiz.py          # Main Python file that runs the quiz
+├── questions.txt    # Question bank (stores all quiz questions and answers)
+└── README.md        # Documentation of the project
+
 
 ---
 
