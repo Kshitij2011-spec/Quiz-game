@@ -1,44 +1,40 @@
+<div align="center">
+
 # India Quiz Game
 
-A simple **Python console-based quiz game** where players answer multiple-choice questions related to India.  
-This project demonstrates Python basics like **file handling, loops, conditionals, and the `time` module**.  
+**A file-driven multiple-choice quiz with elapsed-time scoring.**
 
----
+![Python](https://img.shields.io/badge/Python-CLI-3776AB?style=flat-square&logo=python&logoColor=white) ![Status](https://img.shields.io/badge/Project-Learning%20exercise-64748b?style=flat-square)
 
-## ✨ Features
-- Loads questions from a `questions.txt` file.
-- Multiple-choice format with 4 options each.
-- Timer: 10 seconds per question.
-- Feedback on correct and wrong answers.
-- Small delay between questions for better readability.
-- Final score displayed at the end.
+</div>
 
----
+## What it demonstrates
 
-## 📂 File Structure
-quiz-game/
-│
-├── quiz.py          # Main Python file that runs the quiz
-├── questions.txt    # Question bank (stores all quiz questions and answers)
-└── README.md        # Documentation of the project
+- Reading and parsing a pipe-delimited question bank.
+- Presenting four options and comparing an answer.
+- Measuring elapsed response time with Python's `time` module.
+- Tracking score and replaying a session.
 
+## Run locally
 
----
+Clone the repository. The current script expects the question bank inside a folder called `Quiz Game`, so prepare that folder without modifying source code.
 
-## 📝 Example Question Format
-Each line in `quiz_game_questions.txt` should follow this format:
-Question|Option1|Option2|Option3|Option4|CorrectAnswer
-### Example:
-What is the capital of India?|Mumbai|New Delhi|Kolkata|Chennai|New Delh
----
+```bash
+git clone https://github.com/Kshitij2011-spec/Quiz-game.git
+cd Quiz-game
+python -c "from pathlib import Path; import shutil; Path('Quiz Game').mkdir(exist_ok=True); shutil.copyfile('quiz_game_questions.txt', 'Quiz Game/quiz_game_questions.txt')"
+python quiz_game.py
+```
 
+## Question data format
 
-## ▶️ How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Kshitij2011-spec/quiz-game.git
-   cd quiz-game
-   python quiz_game.py
+```text
+Question|Option 1|Option 2|Option 3|Option 4|Correct answer
+What is the capital of India?|Mumbai|New Delhi|Kolkata|Chennai|New Delhi
+```
 
-   
-   
+## Implementation notes
+
+[quiz_game.py](quiz_game.py) handles the quiz and [quiz_game_questions.txt](quiz_game_questions.txt) contains the questions. The ten-second rule is checked after input returns, rather than interrupting input automatically. Invalid option numbers still need defensive handling.
+
+**Learning goals:** structured data parsing, input validation, loops and simple state management. Automated tests are not documented.
